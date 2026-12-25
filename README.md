@@ -7,13 +7,13 @@ Moderner, eleganter und responsiver Webauftritt für die **Fasnet 2027 in Salmen
 ## 🌟 Funktionen
 
 1. **Der Narrenfahrplan 2027 (`index.html`)**:
-   - Vollständige Übersicht aller 10 Veranstaltungen und Termine der Fasnet 2027 (vom 11.11. bis zum Fasnetsdienstag).
+   - Vollständige Übersicht aller 9 Veranstaltungen und Termine der Fasnet 2027 (vom 11.11. bis zum Fasnetsdienstag).
    - Dynamischer Live-Countdown zum nächsten Highlight.
    - Kategorienfilter (Hauptfasnet, Umzüge, Tradition, Party, Kinder & Familie).
    - Kalender-Export (.ics): Jeden Termin einzeln oder alle Termine auf einmal mit 1 Klick ins eigene Smartphone / Outlook importieren.
    - Integrierter Konfetti-Effekt (Canvas Confetti).
    - Dezenter Floating-Audioplayer mit Salmendinger Hits (*Bella Salmendingen*, *Post geht ab*, *Fasnet Fieber*).
-   - Historischer Rückblick auf die Flyer von 2026.
+   - Originale Narrenfahrplan-Flyer 2027 sowie historischer Rückblick auf die Flyer von 2026.
 
 2. **Das Petz-Portal (`petzen.html`)**:
    - Motto: *„Jessas Jessas heidanei, s wird doch nix bassiert sei... oder doch?“*

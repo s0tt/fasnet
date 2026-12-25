@@ -17,8 +17,8 @@
       weekday: 'Mittwoch',
       day: '11',
       month: 'Nov 2026',
-      startDate: new Date('2026-11-11T11:11:00'),
-      endDate: new Date('2026-11-11T18:00:00'),
+      startDate: new Date('2026-11-11T11:11:00+01:00'),
+      endDate: new Date('2026-11-11T18:00:00+01:00'),
       time: '11:11 Uhr',
       location: 'Dorfplatz / Vereinsheim Salmendingen',
       desc: 'Offizieller Fasnetsbeginn am 11.11. um 11:11 Uhr mit dem Elferrat Salmendingen.',
@@ -26,7 +26,8 @@
     },
     {
       id: 'narrenbaumstellen',
-      title: 'Narrenbaumstellen & Narrenversammlung',
+      title: 'Narrenbaumstellen, Narrenversammlung & Sportheimfasnet',
+      countdownTitle: 'Narrenbaumstellen & Sportheimfasnet',
       category: 'tradition',
       badge: 'Tradition',
       badgeClass: 'badge-tradition',
@@ -34,29 +35,17 @@
       weekday: 'Samstag',
       day: '09',
       month: 'Jan 2027',
-      startDate: new Date('2027-01-09T18:00:00'),
-      endDate: new Date('2027-01-09T23:59:00'),
+      startDate: new Date('2027-01-09T18:00:00+01:00'),
+      endDate: new Date('2027-01-10T03:00:00+01:00'),
       time: '18:00 Uhr',
-      location: 'Dorfplatz & Gasthaus Lamm',
-      desc: 'Feierliches Aufstellen des Salmendinger Narrenbaums am Dorfplatz, anschließend gesellige Narrenversammlung.',
-      subPoints: ['18:00 Uhr Narrenbaumstellen am Dorfplatz', 'Danach Narrenversammlung im Lamm']
-    },
-    {
-      id: 'sportheim',
-      title: 'Sportheim Fasnet',
-      category: 'party',
-      badge: 'Party',
-      badgeClass: 'badge-party',
-      featured: false,
-      weekday: 'Freitag',
-      day: '29',
-      month: 'Jan 2027',
-      startDate: new Date('2027-01-29T20:00:00'),
-      endDate: new Date('2027-01-30T03:00:00'),
-      time: '20:00 Uhr',
-      location: 'Sportheim Salmendingen',
-      desc: 'Die legendäre Sportheim-Fasnet zur Einstimmung auf die heiße Phase! Feiern bis in die Morgenstunden.',
-      subPoints: ['Motto: Wird zeitnah bekanntgegeben', 'Beste Fasnetsmusik & Barbetrieb']
+      location: 'Dorfplatz & Sportheim Salmendingen',
+      desc: 'Aufstellen des Salmendinger Narrenbaums am Dorfplatz, danach Narrenversammlung im Sportheim mit anschließender Sportheimfasnet.',
+      subPoints: [
+        '18:00 Uhr Narrenbaumstellen am Dorfplatz',
+        'Danach Narrenversammlung im Sportheim',
+        'Anschließend Sportheimfasnet',
+        'Motto: ??? (wird noch bekanntgegeben)'
+      ]
     },
     {
       id: 'rathaussturm',
@@ -68,16 +57,16 @@
       weekday: 'Donnerstag',
       day: '04',
       month: 'Feb 2027',
-      startDate: new Date('2027-02-04T15:00:00'),
-      endDate: new Date('2027-02-04T23:59:00'),
+      startDate: new Date('2027-02-04T15:00:00+01:00'),
+      endDate: new Date('2027-02-04T23:59:00+01:00'),
       time: '15:00 Uhr',
       location: 'Rathaus Salmendingen',
       desc: 'Sturm auf das Rathaus, Entmachtung des Ortsvorstehers und Schlüsselübergabe an die Narren.',
-      subPoints: ['15:00 Uhr Rathaussturm', 'Motto: Salmendingen durch Raum & Zeit – Fasnet für jede Epoche', 'Anschließend Narrentreiben im Ort']
+      subPoints: ['15:00 Uhr Rathaussturm', 'Motto: ??? (wird noch bekanntgegeben)']
     },
     {
       id: 'clubfasnet',
-      title: 'Clubfasnet im Jugendclub',
+      title: 'Clubfasnet',
       category: 'party',
       badge: 'Party',
       badgeClass: 'badge-party',
@@ -85,12 +74,12 @@
       weekday: 'Freitag',
       day: '05',
       month: 'Feb 2027',
-      startDate: new Date('2027-02-05T20:00:00'),
-      endDate: new Date('2027-02-06T04:00:00'),
+      startDate: new Date('2027-02-05T20:00:00+01:00'),
+      endDate: new Date('2027-02-06T04:00:00+01:00'),
       time: '20:00 Uhr',
       location: 'Jugendclub Salmendingen',
-      desc: 'Ausgelassene Stimmung bei der Clubfasnet. Motto passend zum Rathaussturm.',
-      subPoints: ['20:00 Uhr Einlass', 'DJ & Barbetrieb']
+      desc: 'Ausgelassene Stimmung bei der Clubfasnet!',
+      subPoints: ['20:00 Uhr Clubfasnet', 'Motto: ??? (wird noch bekanntgegeben)']
     },
     {
       id: 'erbseneintopf',
@@ -102,16 +91,16 @@
       weekday: 'Samstag',
       day: '06',
       month: 'Feb 2027',
-      startDate: new Date('2027-02-06T11:00:00'),
-      endDate: new Date('2027-02-06T14:00:00'),
+      startDate: new Date('2027-02-06T11:00:00+01:00'),
+      endDate: new Date('2027-02-06T14:00:00+01:00'),
       time: '11:00 Uhr',
       location: 'Vor dem DRK-Haus (Feuerwehr)',
       desc: 'Traditioneller Erbseneintopf-Verkauf für das leibliche Wohl. Solange der Vorrat reicht!',
-      subPoints: ['Verkauf vor dem DRK-Haus (Feuerwehr)', 'Frisch zubereitet nach Traditionsrezept']
+      subPoints: ['11:00 Uhr Verkauf vor dem DRK-Haus (Feuerwehr)']
     },
     {
       id: 'kinderfasnet',
-      title: 'Große Kinderfasnet',
+      title: 'Kinderfasnet',
       category: 'kinder',
       badge: 'Eintritt frei',
       badgeClass: 'badge-free',
@@ -119,16 +108,16 @@
       weekday: 'Sonntag',
       day: '07',
       month: 'Feb 2027',
-      startDate: new Date('2027-02-07T13:30:00'),
-      endDate: new Date('2027-02-07T17:30:00'),
-      time: '13:30 Uhr',
+      startDate: new Date('2027-02-07T14:15:00+01:00'),
+      endDate: new Date('2027-02-07T17:30:00+01:00'),
+      time: '14:15 Uhr',
       location: 'Melchinger Halle',
-      desc: 'Ein buntes Programm für Groß und Klein mit Spielen, Tanz und viel Spaß.',
-      subPoints: ['Buntes Programm von Kindergarten und Pfadfindern', 'Auftritt der Prinzengarden', 'Eintritt: Frei']
+      desc: 'Kinderfasnet in der Melchinger Halle mit buntem Programm vom Kindergarten und den Pfadis.',
+      subPoints: ['14:15 Uhr in der Melchinger Halle', 'Buntes Programm vom Kindergarten und den Pfadis', 'Eintritt: frei']
     },
     {
       id: 'fackelumzug',
-      title: 'Fackelumzug & Kappenabend',
+      title: 'Fackelumzug & Fasnet rund um\'s Rathaus',
       category: 'hauptfasnet',
       badge: 'Highlight',
       badgeClass: 'badge-highlight',
@@ -136,16 +125,17 @@
       weekday: 'Sonntag',
       day: '07',
       month: 'Feb 2027',
-      startDate: new Date('2027-02-07T18:00:00'),
-      endDate: new Date('2027-02-08T02:00:00'),
+      startDate: new Date('2027-02-07T18:00:00+01:00'),
+      endDate: new Date('2027-02-08T02:00:00+01:00'),
       time: '18:00 Uhr',
-      location: 'Rund um\'s Rathaus & Feuerwehrhaus',
-      desc: 'Stimmungsvoller Fackelumzug durch die Salmendinger Straßen mit anschließendem bunten Kappenabend.',
+      location: 'Treffpunkt: FW Haus • Rund um\'s Rathaus',
+      desc: 'Fackelumzug ab Feuerwehrhaus mit anschließender Fasnet rund um\'s Rathaus, Programm des Elferrats sowie Musik von Luka & Blechschaden.',
       subPoints: [
-        '18:00 Uhr Fackelumzug am Rathaus',
-        'Danach Fasnet rund um\'s Rathaus (Feuerwehrhaus, Jugendclub, Motorradfreunde)',
-        'Programm des Elferrats & Musik mit Luka',
-        'Kappenabend mit Prämierung im Feuerwehrhaus'
+        '18:00 Uhr Fackelumzug, Treffpunkt: FW Haus',
+        'Danach Fasnet rund um\'s Rathaus',
+        'Feuerwehr, Jugendclub, Motorradfreunde, Lukaräumle',
+        'Programm Elferrat',
+        'Musik: Luka & Blechschaden'
       ]
     },
     {
@@ -158,17 +148,17 @@
       weekday: 'Rosenmontag',
       day: '08',
       month: 'Feb 2027',
-      startDate: new Date('2027-02-08T08:30:00'),
-      endDate: new Date('2027-02-09T03:00:00'),
+      startDate: new Date('2027-02-08T08:30:00+01:00'),
+      endDate: new Date('2027-02-09T03:00:00+01:00'),
       time: 'Ab 08:30 Uhr',
       location: 'Ortsmitte & Feuerwehrhaus Salmendingen',
-      desc: 'Der absolute Höhepunkt der Salmendinger Fasnet mit Riesenbrezeln, Habersammeln und dem großen Festumzug!',
+      desc: 'Der absolute Höhepunkt der Salmendinger Fasnet mit Riesenbrezeln, Habersammeln, Gulaschsuppe, dem großen Festumzug und Straßenfasnet!',
       subPoints: [
         '08:30 Uhr Verkauf Riesenbrezeln (Sportverein)',
         '09:00 Uhr Habersammeln des Elferrats',
         '11:00 Uhr Gulaschsuppe im Feuerwehrhaus',
-        '14:00 Uhr GROSSER ROSENMONTAGSUMZUG mit Prämierung von Wagen & Maskengruppen',
-        '19:00 Uhr Straßenfasnet rund um\'s Rathaus (FW-Haus, Club, Motorradfreunde)'
+        '14:00 Uhr Großer Rosenmontagsumzug mit Prämierung von Wagen & Maskengruppen',
+        '19:00 Uhr Straßenfasnet rund um\'s Rathaus (Feuerwehr, Jugendclub, Motorradfreunde, Lukaräumle)'
       ]
     },
     {
@@ -181,31 +171,23 @@
       weekday: 'Dienstag',
       day: '09',
       month: 'Feb 2027',
-      startDate: new Date('2027-02-09T14:00:00'),
-      endDate: new Date('2027-02-09T20:00:00'),
+      startDate: new Date('2027-02-09T14:00:00+01:00'),
+      endDate: new Date('2027-02-09T20:00:00+01:00'),
       time: '14:00 Uhr',
       location: 'Dorfplatz Salmendingen',
-      desc: 'Bunter Jahrmarkt zum Abschluss der Kampagne mit vielen Spielen, Marktständen und Attraktionen. Jeder darf mitmachen!',
-      subPoints: ['14:00 Uhr Start Jahrmarkt', 'Attraktionen für Alt & Jung', 'Fasnetsausklang']
+      desc: 'Großer Jahrmarkt mit vielen Ständen und Attraktionen! Jeder darf mitmachen!',
+      subPoints: ['14:00 Uhr Großer Jahrmarkt', 'Mit vielen Ständen und Attraktionen!!', 'Jeder darf mitmachen!']
     }
   ];
 
   // Render single event card HTML
-  function renderEventCardHtml(ev, isConfirmed) {
-    var cardClass = 'event-card' + (isConfirmed ? ' confirmed-card' : ' is-tbd-card') + (ev.featured ? ' featured' : '') + (ev.category === 'hauptfasnet' ? ' highlight' : '');
+  function renderEventCardHtml(ev) {
+    var cardClass = 'event-card' + (ev.featured ? ' featured' : '') + (ev.category === 'hauptfasnet' ? ' highlight' : '');
     var subListHtml = ev.subPoints && ev.subPoints.length > 0
       ? '<ul class="event-sub-points">' + ev.subPoints.map(function (p) { return '<li>' + p + '</li>'; }).join('') + '</ul>'
       : '';
 
     var badgeTagHtml = '<span class="badge-tag ' + ev.badgeClass + '">' + ev.badge + '</span>';
-
-    var actionHtml = isConfirmed
-      ? '<div class="event-actions">' +
-          '<button class="btn-cal-add" onclick="window.fasnetCalendar.exportSingle(\'' + ev.id + '\')" title="Fasnetsbeginn in Kalender eintragen">' +
-            '📅 In Kalender' +
-          '</button>' +
-        '</div>'
-      : '';
 
     return (
       '<article class="' + cardClass + '" data-id="' + ev.id + '">' +
@@ -224,7 +206,11 @@
           '<p class="event-desc">' + ev.desc + '</p>' +
           subListHtml +
         '</div>' +
-        actionHtml +
+        '<div class="event-actions">' +
+          '<button class="btn-cal-add" onclick="window.fasnetCalendar.exportSingle(\'' + ev.id + '\')" title="' + ev.title + ' in Kalender eintragen">' +
+            '📅 In Kalender' +
+          '</button>' +
+        '</div>' +
       '</article>'
     );
   }
@@ -240,45 +226,14 @@
         if (filterCategory === 'umzug') {
           return e.id === 'fackelumzug' || e.id === 'rosenmontag';
         }
+        if (filterCategory === 'party') {
+          return e.category === 'party' || e.id === 'narrenbaumstellen';
+        }
         return e.category === filterCategory;
       });
     }
 
-    var confirmedEvents = filtered.filter(function (e) { return e.id === 'kampagnenstart'; });
-    var tbdEvents = filtered.filter(function (e) { return e.id !== 'kampagnenstart'; });
-
-    var html = '';
-
-    // Confirmed planned event (11.11.) rendered at full fidelity
-    if (confirmedEvents.length > 0) {
-      html += '<div class="confirmed-events-wrap">';
-      html += confirmedEvents.map(function (ev) {
-        return renderEventCardHtml(ev, true);
-      }).join('');
-      html += '</div>';
-    }
-
-    // Tentative 2027 events rendered greyed out with prominent overlay banner
-    if (tbdEvents.length > 0) {
-      html += '<div class="tbd-timetable-wrapper">';
-      html += '  <div class="tbd-overlay" aria-hidden="false">';
-      html += '    <div class="tbd-overlay-card">';
-      html += '      <div class="tbd-overlay-icon-wrap"><span class="tbd-overlay-icon">⏳</span></div>';
-      html += '      <h3 class="tbd-overlay-title">Fahrplan 2027 in Abstimmung (TBD)</h3>';
-      html += '      <div class="tbd-overlay-actions">';
-      html += '        <a href="./petzen.html" class="btn btn-petzen tbd-cta-btn">🤫 Geschichte fürs Narrenblatt petzen</a>';
-      html += '      </div>';
-      html += '    </div>';
-      html += '  </div>';
-      html += '  <div class="tbd-events-grid">';
-      html += tbdEvents.map(function (ev) {
-        return renderEventCardHtml(ev, false);
-      }).join('');
-      html += '  </div>';
-      html += '</div>';
-    }
-
-    container.innerHTML = html;
+    container.innerHTML = filtered.map(renderEventCardHtml).join('');
   }
 
   // Live Countdown logic
@@ -303,7 +258,9 @@
     }
 
     if (eventNameEl) {
-      eventNameEl.textContent = nextEvent.title + ' (' + nextEvent.day + '.' + (nextEvent.startDate.getMonth() + 1) + '.)';
+      var monthNum = nextEvent.startDate.getMonth() + 1;
+      var monthStr = monthNum < 10 ? '0' + monthNum : monthNum;
+      eventNameEl.textContent = (nextEvent.countdownTitle || nextEvent.title) + ' (' + nextEvent.day + '.' + monthStr + '.)';
     }
 
     function update() {
@@ -368,13 +325,8 @@
       lines.push('DTSTAMP:' + formatICSDate(new Date()));
       lines.push('DTSTART:' + formatICSDate(ev.startDate));
       lines.push('DTEND:' + formatICSDate(ev.endDate));
-      if (ev.id === 'kampagnenstart') {
-        lines.push('SUMMARY:' + ev.title + ' – Fasnet Salmendingen');
-        lines.push('DESCRIPTION:' + ev.desc.replace(/,/g, '\\,'));
-      } else {
-        lines.push('SUMMARY:[VORLÄUFIG / TBD] ' + ev.title + ' – Fasnet Salmendingen');
-        lines.push('DESCRIPTION:[HINWEIS: Termin in Abstimmung (TBD) durch den Elferrat] ' + ev.desc.replace(/,/g, '\\,'));
-      }
+      lines.push('SUMMARY:' + ev.title + ' – Fasnet Salmendingen');
+      lines.push('DESCRIPTION:' + ev.desc.replace(/,/g, '\\,'));
       lines.push('LOCATION:' + ev.location.replace(/,/g, '\\,'));
       lines.push('STATUS:CONFIRMED');
       lines.push('END:VEVENT');
@@ -409,6 +361,12 @@
       downloadFile(ev.id + '_salmendingen_2027.ics', ics);
     },
     exportAll: function () {
+      if (typeof gtag === 'function') {
+        gtag('event', 'calendar_export_all', {
+          event_category: 'Fahrplan',
+          event_label: 'Alle Termine 2027'
+        });
+      }
       var ics = generateICSContent(events);
       downloadFile('Fasnet_2027_Salmendingen_Alle_Termine.ics', ics);
     }
